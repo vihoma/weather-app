@@ -1,6 +1,6 @@
 Metadata-Version: 2.4
 Name: weather-app
-Version: 0.7.24
+Version: 0.7.25
 Summary: A CLI weather app using OpenWeatherMap API, written in Python 3
 Author-email: Lord Sohron <29570082+vihoma@users.noreply.github.com>
 License: BSD 3-Clause
