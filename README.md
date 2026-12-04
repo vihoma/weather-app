@@ -1,7 +1,7 @@
 # Weather CLI Application
 
 A command-line weather application that provides current weather conditions for
-any location worldwide, with a beautiful terminal interface.
+any location worldwide, with a basic terminal interface (powered by Rich).
 
 ## Features
 
@@ -21,16 +21,20 @@ any location worldwide, with a beautiful terminal interface.
 
 ## Requirements
 
-- Python >= 3.13
+- Python >= 3.14
 - OpenWeatherMap API key (free tier available)
 
 ## Installation
 
-1. Install wheel and dependencies using pip (recommended):
+1. Install wheel and dependencies using `pip` or `uv` (recommended):
    Download the latest release from
    [https://github.com/vihoma/weather-app/releases](https://github.com/vihoma/weather-app/releases)
    ```bash
    pip install weather_app-<version>-py3-none-any.whl
+
+   # OR
+
+   uv tool install weather_app-<version>-py3-none-any.whl
    ```
 
 **OR**
@@ -41,9 +45,13 @@ any location worldwide, with a beautiful terminal interface.
    cd weather-app
    ```
 
-   Install using Poetry:
+   Install/sync project using `poetry` or `uv` (recommended for development):
    ```bash
    poetry install
+
+   # OR
+
+   uv sync
    ```
 
 
@@ -240,30 +248,30 @@ CLI arguments follow this precedence order:
 ### Running Tests
 
 ```bash
-poetry run pytest tests/ -v
+uv run pytest tests/ -v
 ```
 
 ### Code Quality
 
 ```bash
 # Linting
-poetry run ruff check src/
+uv run ruff check src/
 
 # Formatting
-poetry run ruff format src/
+uv run ruff format src/
 
 # Type checking
-poetry run ty src/
+uv run ty src/
 ```
 
 ### Building package
 ```bash
-poetry build
+uv build
 ```
 
 ### Security Features
 
-The application includes several security enhancements:
+The application includes a few features to protect sensitive information:
 
 - **Secure API Key Storage**: API keys are stored using the system's keyring
   service when available
