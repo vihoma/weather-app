@@ -1,0 +1,21 @@
+{
+  "version": 0,
+  "files": {
+    "src/weather_app/observability.py": [
+      {
+        "rule": "deprecated",
+        "startColumn": 1,
+        "endColumn": 15,
+        "lineCount": 1
+      }
+    ],
+    "src/weather_app/services/ui_service.py": [
+      {
+        "rule": "not-callable",
+        "startColumn": 22,
+        "endColumn": 50,
+        "lineCount": 1
+      }
+    ]
+  }
+}

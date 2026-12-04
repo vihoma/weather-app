@@ -1,22 +1,17 @@
 # Agent Guidelines for Weather App
 
-**Always start the conversation by calling:
-`mcp_prism-mcp_session_load_context(project='weather-app', level='deep')`.
-When wrapping up, always call:
-`mcp_prism-mcp_session_save_ledger` and `mcp_prism-mcp_session_save_handoff`.**
-
 ## Build/Lint/Test Commands
-- **Run application**: `poetry run weather`
-- **Run tests**: `poetry run pytest tests/`
-- **Lint with ruff**: `poetry run ruff check src/`
-- **Format code**: `poetry run ruff format src/`
-- **Type check**: `poetry run pyrefly check src/`
-- **Build package**: `poetry build`, but do not run this command during
+- **Run application**: `uv run weather`
+- **Run tests**: `uv run pytest tests/`
+- **Lint with ruff**: `uv run ruff check src/`
+- **Format code**: `uv run ruff format src/`
+- **Type check**: `uv run ty check src/`
+- **Build package**: `uv build`, but do not run this command during
   development to avoid unnecessary builds and overwritten release builds.
-- **Install deps**: `poetry install`
+- **Install deps**: `uv install`
 
 ## Code Style Guidelines
-- **Python version**: 3.13+
+- **Python version**: 3.14+
 - **Design**: Object-oriented with classes and type hints
 - **Formatting**: PEP 8 compliance, enforced by ruff
 - **Imports**: Absolute imports within src/, e.g.:
@@ -30,16 +25,14 @@ When wrapping up, always call:
 
 ## Code Correctness Guidelines
 - Write unit tests for all public methods and critical paths, using pytest
-- Use type hints and pyrefly for static type checking
+- Use type hints and `ty` for static type checking
 - Use ruff for linting and code formatting to maintain consistency
 - Ensure all tests pass before committing code
-- If available, use the prism-mcp server for weather-app for domain-specific
-  knowledge and decision-making related developer preferences and best practices
-- If available, use the cocoindex-code (ccc) MCP server for code comprehension
+- If available, use the `codebase-memory-mcp` MCP server for code comprehension
   and correctness checks
 - If available, use the context7 MCP server for the latest Rich/Click/PyOWM API
   Documentation and for other APIs as needed
-- Run the code formatter (ruff format) after code generation and before
+- Run the code formatter (`ruff format`) after code generation and before
   commits for consistent coding style
 
 ## Project Structure
