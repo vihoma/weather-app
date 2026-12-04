@@ -82,12 +82,12 @@ try {
   $error_suffix"
 }
 
-# Run Pyrefly on the source tree, and fail if there are any errors.
+# Run `ty` on the source tree, and fail if there are any errors.
 try {
-  Write-Host "Checking and fixing type annotation issues in the source tree (Pyrefly)..."
-  pyrefly check --output-format omit-errors --summary=none src/
+  Write-Host "Checking and fixing type annotation issues in the source tree ('ty')..."
+  ty check src/
 } catch {
-  Write-Error "Error: Pyrefly encountered issues fixing the source tree:
+  Write-Error "Error: 'ty' encountered issues fixing the source tree:
   $($_.Exception.Message)
   $error_suffix"
 }
