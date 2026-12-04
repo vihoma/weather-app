@@ -5,7 +5,9 @@ description = "A CLI weather app using OpenWeatherMap API, written in Python 3"
 authors = [
     {name = "Lord Sohron",email = "29570082+vihoma@users.noreply.github.com"}
 ]
-license = {text = "BSD 3-Clause"}
+license = "BSD-3-Clause"
+license-files = ["LICENSE.txt"]
+keywords = ["weather", "cli", "python", "python3", "openweathermap", "asyncio"]
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
