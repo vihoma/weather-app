@@ -1,5 +1,7 @@
 # Weather CLI Application
 
+[![Quality](https://github.com/vihoma/weather-app/actions/workflows/quality.yml/badge.svg)](https://github.com/vihoma/weather-app/actions/workflows/quality.yml)
+
 A command-line weather application that provides current weather conditions for
 any location worldwide, with a basic terminal interface (powered by Rich).
 
