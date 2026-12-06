@@ -1,0 +1,11 @@
+{
+    "schema_version": 2,
+    "commit": "2ad078d0d827d651dfc291aa959975f13e9b5c71",
+    "indexed_at": "2026-11-07T08:35:11Z",
+    "project": "F-source-repos-vihoma-weather-app",
+    "nodes": 6335,
+    "edges": 9965,
+    "original_size": 16908288,
+    "compressed_size": 2304575,
+    "compression_level": 3
+}

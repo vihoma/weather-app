@@ -6,7 +6,8 @@ MagicMock/
 __pycache__/
 .agents/
 .cocoindex_code/
-.codebase-memory/
+# Do not ignore CBM files...
+#.codebase-memory/
 .ruff_cache/
 .venv/
 .vscode/
